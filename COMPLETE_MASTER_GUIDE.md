@@ -9,3 +9,4 @@
 ## 3. Best-Only PSP & PS1 Games Catalog (Supply Your Own Legal Dumps)
 - **PSP (`/ISO/`):** *God of War: Ghost of Sparta*, *Chains of Olympus*, *Crisis Core: Final Fantasy VII*, *Kingdom Hearts: Birth by Sleep*, *Monster Hunter Freedom Unite*, *Persona 3 Portable*, *Final Fantasy Tactics: The War of the Lions*, *Jeanne d'Arc*, *Daxter*, *Grand Theft Auto: Vice City Stories*, *Metal Gear Solid: Peace Walker*, *Patapon 2*, *LocoRoco 2*, *Ridge Racer 2*.
 - **PS1 EBOOTs (`/PSP/GAME/`):** *Final Fantasy VII–IX*, *Castlevania: Symphony of the Night*, *Metal Gear Solid*, *Resident Evil 2*, *Xenogears*, *Vagrant Story*.
+
