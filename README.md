@@ -15,4 +15,3 @@ Contains zero copyrighted ROMs, ISOs, BIOS files, or commercial assets.
 ## Complete Step-by-Step Guide, Cheats & Best-Only Games
 Read **[COMPLETE_MASTER_GUIDE.md](COMPLETE_MASTER_GUIDE.md)** for dummy-proof setup steps, cheat plugins, overclocking tips, and curated best-only game lists.
 
-- **[Support on Ko-fi (https://ko-fi.com/YOUR_KOFI_HANDLE)](https://ko-fi.com/YOUR_KOFI_HANDLE)**
