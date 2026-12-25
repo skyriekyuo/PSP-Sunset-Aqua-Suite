@@ -11,3 +11,6 @@ One-click PowerShell & Python automation suite for **ARK-4 cIPL** on all PSP mod
 
 ## Disclaimer
 Contains zero copyrighted ROMs, ISOs, BIOS files, or commercial assets.
+
+## Complete Step-by-Step Guide, Cheats & Best-Only Games
+Read **[COMPLETE_MASTER_GUIDE.md](COMPLETE_MASTER_GUIDE.md)** for dummy-proof setup steps, cheat plugins, overclocking tips, and curated best-only game lists.
