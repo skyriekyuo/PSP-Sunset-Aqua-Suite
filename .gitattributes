@@ -4,3 +4,4 @@
 *.msixbundle filter=lfs diff=lfs merge=lfs -text
 *.cia filter=lfs diff=lfs merge=lfs -text
 *.nsp filter=lfs diff=lfs merge=lfs -text
+*.cso filter=lfs diff=lfs merge=lfs -text
