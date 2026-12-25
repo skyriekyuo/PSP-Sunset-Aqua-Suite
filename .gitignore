@@ -1,0 +1,10 @@
+﻿*.iso
+*.cso
+*.pbp
+*.sav
+*.bin
+*.ptf
+*.ctf
+*.7z
+*.zip
+__pycache__/

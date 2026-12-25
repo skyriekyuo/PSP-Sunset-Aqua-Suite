@@ -1,0 +1,2 @@
+ms0:/seplugins/category_lite.prx 1
+ms0:/seplugins/cwcheat/cwcheat.prx 1
