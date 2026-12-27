@@ -1,3 +1,13 @@
+# PSP-Sunset-Aqua-Suite
+
+> **Sunset Aqua PSP automation suite for ARK-4 cIPL permanent CFW and ISO staging.**
+
+- **Live Multi-Theme Web Portal:** [https://skyriekyuo.github.io/PSP-Sunset-Aqua-Suite/](https://skyriekyuo.github.io/PSP-Sunset-Aqua-Suite/)
+- **Step-by-Step Setup Guide:** [STEP_BY_STEP_GUIDE.md](./STEP_BY_STEP_GUIDE.md)
+- **Included UI Themes:** iOS Dark Glass | Sunset Aqua | J.A.R.V.I.S. Spatial | Ubuntu Linux | AquaBlue 3DS
+
+---
+
 ![PSP SUNSET AQUA SUITE Banner](assets/banner.svg)
 
 # PSP-Sunset-Aqua-Suite
